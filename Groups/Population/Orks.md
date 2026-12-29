@@ -20,25 +20,21 @@ group_status: Aktywna (wymierający Orkowie, rosnący Półorkowie)
 > | ---- | ---- |
 > | Inne nazwy | Zmienieni, Orkowie, Półorkowie |
 > | Siedziba (Półorkowie) | Półwysep Zachodni, centralne prowincje [[Second Empire\|Drugiego Imperium]] |
-> | Status Orków | Wymarli / Wybici pod koniec okresu |
-> | Status Półorków | Zintegrowana, szybko rosnąca część klasy robotniczej i wojskowej |
+> | Status Orków | Dzicy / Bandy na rubieżach, tępieni przez Inkwizycję |
+> | Status Półorków | Obywatele drugiej kategorii, rosnący ruch emancypacyjny |
 
 ## Podział na dwie linie genetyczne
 
 Wskutek wydarzeń Wojny Chimerycznej, Zmienieni wyodrębnili się na dwa zupełnie odmienne demograficznie i społecznie odłamy:
 
-### 1. Czystej Krwi Orkowie (Przeklęci)
-*   **Cechy:** Posiadają potężną, zdeformowaną posturę, szaro-zieloną skórę oraz wrodzoną, kontrolowaną przez Echo żądzę mordu i szał bojowy (demoniczną skazę).
-*   **Rola w historii:** Stanowili główną siłę uderzeniową wrogich armii w wojnach XII–XIV wieku. Używani jako niszczycielska piechota przez zbuntowanych magów i sekty.
-*   **Uwiąd i Wymarcie:** Ze względu na nieustanny udział w krwawych konfliktach, brak dbałości o przyrost naturalny oraz bezwzględną eksterminację ze strony inkwizycji [[Church of the Phoenix|Kościoła Feniksa]], ich populacja systematycznie spadała. Z szczytowego poziomu **308,65 tysięcy w 1200 AI** spadła do **42 tysięcy w 1700 AI**. W praktyce są rasą wymarłą w granicach cesarstwa.
+### 1. Czystej Krwi Orkowie (Zwykli Orkowie)
+*   **Cechy:** Posiadają potężną, zdeformowaną posturę, szaro-zieloną skórę oraz naturalną predyspozycję do nieludzkiej siły fizycznej i odporności.
+*   **Rola w historii i status w 1600 AI:** Dawna broń chimeryczna z okresu Wojny Chimerycznej, która z czasem utraciła demoniczną skazę i zyskała pełną wolną wolę. W erze renesansu żyją głównie na dzikich rubieżach świata w rozproszonych bandach i odizolowanych osadach. Są bezwzględnie tępieni przez wojska cesarskie oraz Inkwizycję [[Church of the Phoenix|Kościoła Feniksa]], przez co ich populacja drastycznie kurczy się w cywilizowanych granicach.
 
 ### 2. Półorkowie (Half-Orks)
-*   **Cechy:** Mieszańcy zrodzeni ze związków ludzi i Zmienionych. Są pozbawieni pierwotnej, demonicznej furii i anomalii psychicznych Orków. Dziedziczą jednak ich wzrost, gęstość kości i odporność fizyczną.
-*   **Ewolucja Demograficzna:** W przeciwieństwie do wymierających Orków, Półorkowie odnaleźli swoje miejsce jako normalna, zintegrowana część społeczeństwa. Ich populacja rośnie gwałtownie:
-    *   *1100 AI:* 21,68 tysiąca.
-    *   *1200 AI:* 154,33 tysiąca (adaptacja po pierwszej fazie wojny).
-    *   *1600 AI:* **860,87 tysięcy** (dynamiczna klasa robotnicza, dokerzy, górnicy, najemnicy).
-    *   *1700 AI:* **1,03 miliona** (rosnąca siła społeczna organizująca ruchy emancypacyjne).
+*   **Cechy:** Mieszańcy zrodzeni ze związków ludzi i Zmienionych. Dziedziczą po orkach wzrost, gęstość kości i odporność fizyczną, nie wykazując skaz psychicznych.
+*   **Status Społeczny w 1600 AI:** Są traktowani z głęboką niechęcią i uprzedzeniami. Społecznie pozycjonuje się ich jako obywateli drugiej kategorii, stojących w hierarchii nawet poniżej najuboższego chłopstwa. Stanowią tanią siłę roboczą (dokerzy, górnicy, najemnicy) w centralnych prowincjach [[Second Empire|Drugiego Imperium]].
+*   **Dążenia Emancypacyjne:** Mimo dyskryminacji są zintegrowani ze społeczeństwem. Wraz z nadejściem ery renesansu (1600 AI), rosnąca liczebność (ok. 860 tysięcy) i świadomość społeczna Półorków popycha ich do organizowania się i ubiegania o równe prawa obywatelskie w imperium.
 
 ---
 
