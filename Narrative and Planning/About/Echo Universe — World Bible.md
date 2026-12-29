@@ -59,7 +59,12 @@ Ciemna magia charakteryzuje się czerpaniem energii z cudzej woli/życia lub bez
 
 #### 1. Elfy (Homo sapiens alatus/nobilis)
 *   **Cechy:** Wyżsi, smuklejsi, o wydłużonym okresie życia (**średnio 140–180 lat**).
-*   **Status demograficzny:** Podczas ekspansji Pierwszego Imperium stanowili niewielką elitę rządzącą (5–10% na Południu i w Krainie Smoków). Pod koniec istnienia imperium na Północy ich odsetek wrósł do 20–30% populacji. W 1600 AI stanowią trzon arystokracji i mieszczaństwa Western Peninsula.
+*   **Status demograficzny:** Podczas ekspansji Pierwszego Imperium stanowili niewielką elitę rządzącą (5–10% na Południu i w Krainie Smoków). Pod koniec istnienia imperium na Północy ich odsetek wzrósł do 20–30% populacji. W 1600 AI stanowią trzon arystokracji i mieszczaństwa Western Peninsula.
+*   **Główne Podgrupy:**
+    1.  **Wysokie Elfy ([[Elves|Aethani]]):** Tradycjonaliści, dominujący politycznie i kulturowo w Drugim Imperium.
+    2.  **[[Dark Elves|Mroczne Elfy (Wyspiarskie)]]:** Zamieszkujące Królestwa Korsarzy, przystosowane do morza i posługujące się magią sztormów.
+    3.  **[[Green Elves|Zielone Elfy (Leśne)]]:** Historyczni wyznawcy paktu naturalnego, współcześnie mocno zasylowani ze społecznościami Północy.
+    4.  **[[Ice Elves|Lodowe Elfy (Mroźne)]]:** Potomkowie wyprawy [[Magnus|Magnusa]] z 400 AI, przystosowani biologicznie i magicznie do wiecznego mrozu Dalekiej Północy.
 
 #### 2. Jaszczuroludzie (Lizardfolk)
 *   **Cechy:** Większość populacji to zwykli ludzie przystosowani do życia na mokradłach. Jedynie nieliczne, rządzące kasty poddane przymusowej transmutacji przez starożytne smoki i magów posiadają permanentne gadzie cechy (łuski, zmiennocieplność, specyficzną budowę ciała).
@@ -114,7 +119,12 @@ Ciemna magia charakteryzuje się czerpaniem energii z cudzej woli/życia lub bez
 ### Oś Czasu Drugiego Imperium (0 AI do 1600 AI)
 *   **0 AI — Założenie Drugiego Imperium:** Zjednoczenie Półwyspu Zachodniego przez potomka ostatniej cesarzowej.
 *   **200 AI — Złoty Wiek:** Kontrola nad niemal całą zachodnią częścią kontynentu.
-*   **500 AI — Inwazja zza Gór:** Najazd ludów ze wschodu, wojny domowe. Imperium cudem ocalało, kurcząc się do centralnej doliny.
+*   **ok. 280 AI — Kolegium Atylkańskie:** Powstanie akademii na wyspie [[Atylkar]].
+*   **298–300 AI — Wojna Czarnego Cesarza:** [[Black Emperor|Czarny Cesarz]] uzurpuje władzę; obalony w krwawej wojnie domowej przez sojusz lojalistów i [[Mage Chapter|Kapituły]] pod wodzą [[Magnus|Magnusa]].
+*   **301–380 AI — [[Aetheric Blight|Zaraza Aeteryczna]]:** Magiczna pandemia dziesiątkuje populację (spadek o 40%, 32% netto do 400 AI).
+*   **ok. 400 AI — Wielki Exodus:** Magnus i 60-70 tysięcy elfów wyruszają na Daleką Północ, dając początek [[Ice Elves|Lodowym Elfom]].
+*   **500 AI — Inwazja zza Gór:** Najazd ludów ze wschodu. Imperium cudem ocalało, kurcząc się do centralnej doliny.
+*   **ok. 650 AI — Wieczny Sztorm:** Kapituła izoluje Atylkar magiczną barierą przed najazdem ze wschodu. Pakt Autonomii w zamian za stały dopływ bojowych magów dla cesarstwa.
 *   **1100–1300 AI — Wielkie Krucjaty:** Wojny religijne prowadzone przez Kościół Feniksa.
     *   **Wojna Chimeryczna (1100-1200 AI):** Najważniejszy konflikt Krucjat. Buntownicy użyli transmutacji ciał, tworząc Zmienionych (Orków) i przyzywając potwory z Echa, co skaziło demograficznie i społecznie kontynent.
 *   **1300–1310 AI — Smocza Wojna Domowa:** Ostatnia wojna świętych na początku XIV wieku. Konflikt z wygnanymi smokami na Północy, które ostatecznie rozproszono i zepchnięto w legendy.

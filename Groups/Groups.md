@@ -43,12 +43,14 @@ Population groups include ethnicities, nationalities, cultures, and other broad 
 - **[[General]]**
 - **[[Political]]**
 	- [[Council of Scales]]
+	- [[Mage Chapter]]
 	- [[Phoenix Empire]]
 	- [[Second Empire]]
 - **[[Population]]**
 	- [[Dark Elves]]
 	- [[Elves]]
 	- [[Green Elves]]
+	- [[Ice Elves]]
 	- [[Lizardfolk]]
 - **[[Religious]]**
 	- [[Church of the Phoenix]]

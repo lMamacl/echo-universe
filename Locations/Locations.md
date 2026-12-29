@@ -1,5 +1,5 @@
 ---
-Tags:
+tags:
 - location
 - folder-note
 ---
@@ -44,6 +44,9 @@ Settlements include towns, villages, cities, and other localized groups of perma
 # Table of Contents
 
 %% Begin Waypoint %%
+- [[Asurie]]
+- [[Atylkar]]
+- [[Atylsekor]]
 - [[Great Western Isles]]
 - [[Northern Continent]]
 - [[Southern Continent]]
