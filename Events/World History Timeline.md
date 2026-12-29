@@ -94,11 +94,16 @@ aliases:
 *   **Rok 0 AI — Założenie:** Charyzmatyczny wódz Aurelius jednoczy Półwysep Zachodni i ogłasza powstanie [[Second Empire|Drugiego Imperium]].
 *   **Rok 200 AI — Hegemonia:** Imperium kontroluje niemal cały zachodni kontynent. [[Church of the Phoenix|Kościół Feniksa]] przejmuje rolę głównej instytucji religijnej, czcząc bogów jako siedem niezależnych Aspektów Feniksa.
 
-### Okres Wojen Domowych i Skurczenia (200 AI do 500 AI)
-*   Kryzys dynastyczny i wewnętrzne walki o władzę w łonie Kościoła i arystokracji.
+### Okres Wojen Domowych, Uzurpacji i Zarazy (200 AI do 500 AI)
+*   **ok. 280 AI — Założenie Akademii na Atylkarze:** [[Mage Chapter|Kapituła Magów]] zakłada Kolegium Magów w mieście [[Asurie]] na wyspie [[Atylkar]].
+*   **298–300 AI — Wojna Czarnego Cesarza:** [[Black Emperor|Czarny Cesarz]] (Elandir z rodu Atylkaru) morduje cesarza Aureliusa II i uzurpuje tron. Zostaje pokonany w krwawej [[Black Emperor Rebellion|wojnie domowej]] przez sojusz lojalistów, Kościoła i Kapituły pod wodzą [[Magnus|Magnusa]]. Koronacja Aureliusa IV.
+*   **301–380 AI — [[Aetheric Blight|Zaraza Aeteryczna]] (Purpurowy Wiąd):** Skażenie Echa po wojnie domowej wywołuje magiczną pandemię. Śmierć 40% ludności Drugiego Imperium (32% strat netto pod koniec stulecia). Wzrost religijnego fanatyzmu i niechęci do magii.
+*   **ok. 400 AI — Wielki Exodus Magnusa:** Zniechęcony teokratyzacją imperium Magnus rezygnuje z przewodnictwa Kapituły i wyrusza z 60-70 tysiącami elfich kolonistów na Daleką Północ. Zaginieni dla historii imperium, z czasem dają początek [[Ice Elves|Lodowym Elfom]].
 
-### Inwazja ze Wschodu i Upadek Rubieży (500 AI)
-*   **Wielki Najazd:** Ludy zza Gór Zmierzchu najeżdżają i podbijają rubieże Drugiego Imperium. Cesarstwo cudem ocalało, kurcząc się do centralnej, bezpiecznej doliny na Półwyspie Zachodnim. Odtąd funkcjonuje jako lokalny hegemon o ograniczonym zasięgu (kontrolując około 30% dawnego prime).
+### Inwazja ze Wschodu i Izolacja Atylkaru (500 AI do 700 AI)
+*   **500 AI — Wielki Najazd ze Wschodu:** Ludy zza Gór Zmierzchu najeżdżają i podbijają rubieże Drugiego Imperium. Cesarstwo kurczy się do centralnej doliny na Półwyspie Zachodnim.
+*   **ok. 650 AI — Izolacja Atylkaru:** W obliczu głębokiego wdarcia się barbarzyńców w terytoria imperium, Kapituła Magów wznosi wokół wyspy Wieczny Sztorm, odcinając ją od świata.
+*   **ok. 660 AI — Pakt Autonomii:** W zamian za polityczną niezależność wyspy Atylkar, Kapituła gwarantuje imperium stały dopływ bojowych magów do walki z najeźdźcami. Imperium stopniowo odpiera wrogów i stabilizuje swoje nowe, węższe granice.
 
 ### Era Krucjat i Wojna Chimeryczna (1100 AI do 1300 AI)
 *   **Krucjaty Kościoła:** Seria agresywnych wojen religijnych prowadzonych przez Kościół Feniksa.
@@ -107,6 +112,14 @@ aliases:
 
 ### Smocza Wojna Domowa (1300 AI do 1310 AI)
 *   **Ostatnia Wojna Świętych:** Konflikt na Północy z wygnanymi, oszalałymi smokami. Północne rycerstwo i gildie ostatecznie rozbijają i wypierają smoki z cywilizowanych ziem, spychając je na dalekie rubieże i w rejony legend.
+
+### Późne Średniowiecze i Koniec Epoki Świętych (1310 AI do 1500 AI)
+*   **1310–1400 AI — Konsolidacja Triumwiratu:** Wytępienie czarnoksiężników i nekromantów po Wojnie Chimerycznej oraz spacyfikowanie zbuntowanej szlachty. Nowy stabilniejszy reżim w [[Second Empire|Drugim Imperium]] wsparty na Triumwiracie: Imperatorze, Senacie i silnej roli instytucjonalnej Kościoła (zjazd/parlament wzorowany na Bizancjum).
+*   **ok. 1420–1425 AI — [[War of the Last Saints|Wojna Ostatnich Świętych]]:** 5-letnia wojna domowa wywołana przez przyrodniego brata Imperatora [[Emperor Aurelius V|Aureliusza V]], dążącego do przywrócenia absolutnych przywilejów magnaterii. Sojusz imperialny prowadzony przez [[Saint Sansia|Świętą Sansię]] (ostatnią ze Świętych, czempionkę wojny sprawiedliwej) odnosi zwycięstwo, a uzurpator ginie w pojedynku z jej rąk.
+*   **1425–1464 AI — Era Reform i Cichy Konflikt z Patriarchatem:** Imperator Aureliusz V wprowadza litość dla pokonanych oraz reformuje sądownictwo i prawa chroniące najuboższych. Narasta cichy spór z Najwyższym Patriarchą [[Church of the Phoenix|Kościoła Feniksa]], który sabotuje edykty cesarskie i izoluje Świętą Sansię, bojąc się jej autorytetu duchowego i prób reformy moralnej Kościoła.
+*   **1464 AI — Pozbawienie Patriarchy Urzędu:** Aureliusz V zrywa z teokracją i odwołuje Najwyższego Patriarchę, rozpoczynając rok radykalnych reform.
+*   **1465 AI — Zamach w Letniej Rezydencji i Przewrót Teokratyczny:** Aureliusz V, Święta Sansia i ich troje dzieci giną w tajemniczym pożarze (powszechnie uznawanym za skrytobójstwo na zlecenie kleru i magnatów). Kościół przejmuje rolę "rozjemcy", koronuje 11-letniego marionetkowego kuzyna, powołuje odwołanego Patriarchę na Regenta i trwale kodyfikuje teokratyczną władzę Kościoła nad imperium, cofając reformy społeczno-prawne.
+
 
 ### Era Obecna: Renesans (1600 AI)
 *   **Postęp Rzemiosła:** Dynamiczny rozwój wolnej Północy (20–30 konkurujących ze sobą królestw i republik kupieckich). Rozkwit wczesnorenesansowej nauki (druk, nawigacja dalekomorska, mechanizmy runiczne w rzemiośle). Brak maszyn parowych.

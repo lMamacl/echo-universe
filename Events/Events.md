@@ -22,8 +22,11 @@ World builders are encouraged to create their own folders and organize appropria
 # Table of Contents
 
 %% Begin Waypoint %%
+- [[Aetheric Blight]]
+- [[Black Emperor Rebellion]]
 - [[The Echo Shattering]]
 - [[War of Two Empires]]
+- [[War of the Last Saints]]
 - [[World History Timeline]]
 
 %% End Waypoint %%

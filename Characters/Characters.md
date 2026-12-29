@@ -93,11 +93,17 @@ However...
 # Table of Contents
 
 %% Begin Waypoint %%
+- [[Black Emperor]]
+- [[Emperor Aurelius V]]
 - [[Empress Aetheria]]
 - [[Khaine]]
+- [[Magnus]]
+- [[Mandos]]
 - [[Misha]]
 - [[Phoenix Emperor]]
+- [[Prince Valerius]]
 - [[Raicha]]
+- [[Saint Sansia]]
 - [[The Spider God]]
 
 %% End Waypoint %%
