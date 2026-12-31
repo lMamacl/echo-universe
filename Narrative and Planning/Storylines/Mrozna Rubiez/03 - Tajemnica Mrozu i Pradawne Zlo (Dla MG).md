@@ -9,86 +9,80 @@ tags:
 aliases:
   - Mroźna Rubież — Tajemnica MG
   - Klątwa Poznania
+  - Kataklizm Sewerian
   - Pomost do Kampanii 2
 ---
-# Mroźna Rubież — Tajemnica Mrozu, Szaleństwo i Klątwa Poznania (TYLKO DLA MG)
+# Mroźna Rubież — Tajemnica Mrozu, Kataklizm Alwarji i Klątwa Poznania (TYLKO DLA MG)
 
 > [!warning] Strefa spoilerów (Tylko dla Mistrza Gry)
-> Nie udostępniaj tego pliku graczom. Zawiera pełną prawdę o **sprzężeniu zwrotnym mrozu i strachu**, **Klątwie Poznania**, roli **Wspólnoty Severyjskiej** oraz gotowy pomost do **Kampanii 2 w Stolicy**.
+> Nie udostępniaj tego pliku graczom. Zawiera prawdę o **kataklizmie, który zmusił Sewerian do opuszczenia Alwarji w XIV w. AI**, **sprzężeniu zwrotnym mrozu i strachu**, **Klątwie Poznania** oraz gotowy pomost do **Kampanii 2 w Stolicy**.
 
 ---
 
 ## 1. Prawda Absolutna: Mróz to Tylko Objaw — Domeną Bytu Jest SZALEŃSTWO
 
-### Czym Jest Prastara Świadomość w Głębi Gór?
-W najgłębszych komorach pod opuszczonymi ruinami budzi się **prastara, wypaczona świadomość/idea w [[The Echo Plane|Płaszczyźnie Echa]]** — Wasz odpowiednik Cthulhu:
-*   *Pochodzenie (do celowego niedopowiedzenia przez MG lub wyboru):* Może to być mroczny, oszalały relikt po historycznej fragmentacji [[Phoenix Emperor|Cesarza Feniksa]] albo **starsze, zapomniane bóstwo zimy, pustki i obłędu**, którego imię wymazano tysiące lat temu.
-*   **Domena prawdziwa:** **Mróz jest jedynie fizyczną oznaką i narzędziem — prawdziwą domeną tego Bytu jest SZALEŃSTWO.** Chłód służy do łamania spokoju, wywoływania głodu, izolacji i rozpaczy, bo w panice ludzki umysł najłatwiej pęka i otwiera się na Echo.
+### Czym Jest Prastara Świadomość pod Arksylenem?
+W najgłębszych komorach pod **Arksylenem** *(łac. Arx Silentii)* na północno-wschodniej ścianie górskiej **Alwarji (Zagarji)** budzi się **prastara, wypaczona świadomość/idea w [[The Echo Plane|Płaszczyźnie Echa]]** — Wasz odpowiednik Cthulhu:
+*   *Pochodzenie (do wyboru MG lub celowego niedopowiedzenia):* Mroczny, oszalały relikt po fragmentacji [[Phoenix Emperor|Cesarza Feniksa]] albo **starsze, zapomniane bóstwo zimy, pustki i obłędu**, którego imię wymazano jeszcze przed erą Imperium.
+*   **Domena prawdziwa:** **Mróz jest jedynie fizycznym objawem i narzędziem — prawdziwą domeną tego Bytu jest SZALEŃSTWO.** Chłód służy do wywoływania głodu, izolacji i rozpaczy, bo w panice ludzki umysł najłatwiej pęka i otwiera się na Echo.
+
+### Jak Łączy Się to z Państwem Sewerian za Górami i Kataklizmem (XIV w. AI)?
+*   **Główne państwo Sewerian** zawsze leżało **za północno-wschodnimi górami, nad rzeką Sewą**. Kotlina **Alwarja** była w V–XIII w. AI ich **wysuniętą prowincją ekspansji („dostawką”)** — kwitnącą, ciepłą krainą z pięknym miastem **Kordyn** *(Cordunum)* i winnicami w **Solwinie** *(Solis Vinea)*.
+*   **Kataklizm ok. 1320–1360 AI:** Wyszkoleni na wiedzy imperialnej badacze Sewerian w **Arksylenie** naruszyli pradawną szczelinę i **doszło do pierwszego przebudzenia Bytu Szaleństwa**:
+    *   Klimat Alwarji gwałtownie się załamał — winnice w Solwinie wymarzły w kilka sezonów.
+    *   Fala obłędu, głodu i zarazy zdziesiątkowała prowincję.
+    *   Rada Sewerian **zapłaciła straszliwą cenę, by zapieczętować Byt** — a zrozumiawszy **Klątwę Poznania**, **celowo wymazała imię i prawdziwą naturę Bytu z własnych kronik**. Następnie **porzucili peryferyjną Alwarję i wycofali się za góry, do swojego głównego państwa nad Sewą**, pilnując przełęczy (dzisiejszego **Ostrogardu**), by nikt nie wracał w stronę Arksylenu.
+*   **30 lat pustki i ponowne zasiedlenie (ok. 1390 AI):** Nieświadomi osadnicy z Królestwa i pomniejsze klany wkroczyli w górę **Alwy** do opuszczonej kotliny, zasiedlili pusty Kordyn i założyli **kilkadziesiąt wsi**.
+*   **Iskra w 1805 AI:** **Ruda Immaterium** w **Szybie Fosalba** *(Fossa Alba)* jest **skrystalizowanym osadem tamtego kataklizmu i dawnych pieczęci**. Masowe drążenie najniższych sztolni po raz drugi rozkręciło zamek w celi Bytu!
 
 ### Mechanizm Sprzężenia Zwrotnego
-W odizolowanej dolinie działa samonapędzająca się spirala:
 1. Temperatura spada → rośnie głód, choroby spaczenia i lęk przed śmiercią.
-2. Mieszkańcy miasteczek, obozu uchodźców i wsi wpadają w panikę → część desperatów wraca do **krwawych ofiar „starym bogom”**.
+2. Mieszkańcy **Skarwicy**, **Obozu Uchodźców** i kilkudziesięciu wsi (w tym **Koldyna**) wpadają w panikę → część wraca do **krwawych ofiar „starym bogom”**.
 3. Ponieważ **świadomość, strach i wiara bezpośrednio karmią Echo**, ludzki lęk i rytuały wzmacniają Byt.
 4. Wzmocniony Byt jeszcze bardziej obniża temperaturę i sączy szepty w sny mieszkańców.
 
 ### **Klątwa Poznania** *(Nieusuwalny Szept — Cognitohazard)*
-Najmroczniejszy mechanizm kampanii:
 > [!caution] Sama świadomość jest infekcją
 > **Sama wiedza o tym, jak ten byt działa i czym jest, sprawia, że nie da się go wymazać z umysłu.** Od chwili, gdy postać w pełni zrozumie naturę Bytu i sprzężenia zwrotnego, Byt zaczyna **stopniowo szeptać do niej przez dni, tygodnie, miesiące, lata i dekady** — podsuwając pozornie logiczne myśli, lęki i wizje — **aż nosiciel mimowolnie mu się nie odda.**
 
-### Dlaczego Wspólnota Severyjska Strzeże „Tajemnicy Nieznanej Nawet Im Samym”?
-Przodkowie **Severian** (z linii exodusu [[Magnus|Magnusa]]) przed wiekami pokonali lub uśpili to zagrożenie i **zapłacili cenę odkrycia Klątwy Poznania**.
-*   Aby nie dopuścić do odrodzenia klątwy przez własnych potomków, **celowo wymazali z własnych pieśni i przekazów imię, naturę oraz opis Bytu**.
-*   Współcześni Severianie strzegą więc **tajemnicy nieznanej nawet im samym** — przekazując z pokolenia na pokolenie wyłącznie surowe zakazy (nie kopać w górach, nie nazywać cieni), rytuały pieczętujące oraz **żelazną dyscyplinę umysłu przeciw lękowi, panice i bólowi**, bo to właśnie strach otwiera drzwi szeptowi.
-
-### Iskra z 1805 AI
-Głębokie wydobycie **Rudy Immaterium** (zastygłych węzłów mocy powstałych przez wieki w pobliżu starych pieczęci) naruszyło strukturę więzienia. Pierwszy spadek temperatury nie wydawał się katastrofą — ale wywołał panikę w dolinie, a panika uruchomiła sprzężenie zwrotne.
+Właśnie dlatego dzisiejsi **Sewerianie zza gór** strzegą **tajemnicy nieznanej nawet im samym** — przekazują wyłącznie surowe zakazy (nie kopać w górach, nie nazywać cieni), stare rytuały pieczęci oraz **żelazną dyscyplinę umysłu przeciw lękowi, panice i bólowi**.
 
 ---
 
-## 2. Pięć Warstw Odkrywania Prawdy (i Pułapka Poznania)
+## 2. Pięć Warstw Odkrywania Prawdy *(zsynchronizowane z Etapami 0–5)*
 
-| Warstwa | Co sądzą gracze | Kiedy | Tropy MG |
+| Warstwa | Co sądzą gracze | Etap | Tropy MG |
 | :---: | :--- | :---: | :--- |
-| **1. Anomalia pogody** | „Nienaturalna zima, do zbadania przez Klub Meteorologów”. | **Prolog** | Wykresy barometrów, zerwane depesze. |
-| **2. Choroba i zabobon** | „Wąwóz ogarnęła panika, choroby z biedy i głupie przesądy”. | **Akt I** | Ofiary w Miasteczku przy Wąwozie, pierwsze szepty i ślady rytuałów. |
-| **3. Wroga ofensywa** | „To robota tzw. *Zimowych Elfów* (Severian) albo sabotaż z miasta”. | **Akt II (początek)** | Ataki na konwoje, plotki w Forcie, lęk przed obcymi. |
-| **4. Ruda Immaterium i spirala** | „Przemysł rozwalił stare ruiny, a strach wsi naprawdę coś karmi!”. | **Akt II (koniec) – III** | Choroby spaczenia w kopalniach, rurociągi Kolegium, działająca ofiara w Wiosce na Skraju. |
-| **5. Pełna prawda *(Zarażenie!)*** | „Poznaliśmy naturę Bytu i wiemy, dlaczego Severianie milczeli — **i teraz szept jest w naszych głowach**”. | **Akt IV** | Przekroczenie zakazu w ruinach, ostrzeżenie Severian, pierwsza cicha myśl Bytu w umyśle gracza tuż przed finałem. |
+| **1. Anomalia pogody** | „Nienaturalna zima w górze Alwy, do zmierzenia przez Klub Meteorologów”. | **Etap 0 (Prolog)** | Tablice izobar, urwane depesze. |
+| **2. Choroba i zabobon** | „W Skarwicy panuje histeria i dziwny mróz”. | **Etap 1 (Akt I)** | „Zimny Sen”, geometryczny szron na *Boreaszu I*, panika mieszkańców. |
+| **3. Wroga ofensywa & Stary Świat** | „Sewerianie zza gór atakują kopalnie — ale dlaczego porzucili piękne miasto i winnice?”. | **Etap 2 (Akt II)** | **Solwin** i łaciński dziennik sprzed 450 lat; sabotaż maszyn w **Szybie Fosalba**; wyciek rurociągu w Kordynie. |
+| **4. Spirala strachu** | „Ofiary we wsiach naprawdę karmią zimę, a rdzeń inkantacji jest wspólny!”. | **Etap 3 (Akt III)** | Noc Krwawej Ofiary, ostrzeżenie emisariusza Wspólnoty Seweryjskiej. |
+| **5. Pełna prawda *(Zarażenie!)*** | „Poznaliśmy naturę Bytu i powód odwrotu Sewerian za Sewę — **i teraz Szept jest w naszych głowach**”. | **Etap 5 (Akt IVb)** | **Arksylen**, pierwszy cichy szept Bytu w umyśle gracza przed finałowym wyborem. |
 
 ---
 
 ## 3. Cztery Ścieżki Finałowe i **Ciężki Cliffhanger**
 
-Żadne zakończenie nie usuwa **Klątwy Poznania** — dlatego każde kończy się pytaniem o cenę przetrwania:
-
-1.  **Uśpienie / Zniszczenie Manifestacji i Odbudowa Pieczęci (z Severianami):**
-    Zasypanie głębokich sztolni Rudy Immaterium, poświęcenie kluczowego rdzenia *„Boreasza I”* i przywrócenie tabu. Mróz cofa się, gospodarka regionu upada, a Severianie dają drużynie ciężki wybór: **zostać dobrowolnie na wygnaniu i w milczeniu na północy**, czy wrócić do cywilizacji.
-2.  **Klatka Technologiczna Kolegium Magicznego:**
-    Spętanie anomalii za pomocą rezerwuarów Rudy Immaterium i rurociągów mocy. Utrzymuje wydobycie i ratuje prestiż Korony „na teraz”, ale tworzy bombę z opóźnionym zapłonem oraz stałe ognisko chorób spaczenia w regionie.
-3.  **Przesilenie Polityczne (Generał vs. Gubernator / Los Prawdy):**
-    Los **Fortu i 2. Armii** (Lojalizm vs. Republika) oraz decyzja graczy, **czy spróbować ostrzec Stolicę Królestwa** (co paradoksalnie może **rozprzestrzenić Klątwę Poznania na tysiące uczonych i czytelników gazet!**), czy **zamilknąć**, by chronić świat przed zarazą informacji.
-4.  **Tragiczna Ewakuacja (Przegrane Zegary):**
-    Gdy Zegar 1 (`5`) i Zegar 4 (`4`) osiągną maksimum, ocalałym zostaje rozpaczliwy odlot *„Boreaszem I”* znad zamarzającej, oszalałej doliny — z bagażem wspomnień i Szeptu.
+1.  **Uśpienie i Odbudowa Pieczęci (z Sewerianami):** Zasypanie **Szybu Fosalba**, poświęcenie rdzenia *„Boreasza I”* i przywrócenie tabu. Mróz cofa się, gospodarka oparta na Rudzie Immaterium upada, a Sewerianie stawiają ciężki wybór: **zostać dobrowolnie na wygnaniu i w milczeniu w górach**, czy wrócić w dół Alwy do cywilizacji.
+2.  **Klatka Technologiczna Kolegium Magicznego:** Spętanie szczeliny za pomocą rezerwuarów Rudy Immaterium i rurociągów mocy. Utrzymuje wydobycie „na teraz”, ale tworzy bombę z opóźnionym zapłonem i stałe ognisko chorób spaczenia w Alwarji.
+3.  **Przesilenie Polityczne (Generał vs. Gubernator / Los Prawdy):** Los **Ostrogardu i 2. Armii** (Lojalizm vs. Republika) oraz decyzja graczy, **czy ostrzec Stolicę Królestwa** (co paradoksalnie może **rozprzestrzenić Klątwę Poznania na tysiące uczonych i czytelników gazet!**), czy **zamilknąć**, by chronić świat przed zarazą informacji.
+4.  **Tragiczna Ewakuacja (Przegrane Zegary):** Gdy Zegar 1 (`5`) i Zegar 4 (`4`) osiągną maksimum, ocalałym zostaje rozpaczliwy odlot *„Boreaszem I”* znad zamarzającej, oszalałej Alwarji.
 
 > [!important] Finałowy Cliffhanger Kampanii 1
-> **Nawet jeśli drużyna pokona lub uśpi budzącego się Boga, nie ma gwarancji, że on nie powróci — dopóki choć jeden z nich żyje.** Jeśli choć jedna postać opuści dolinę żywa i wróci do Stolicy, w ciągu najbliższych dekad może nieświadomie skazać całe Królestwo na zagładę.
+> **Nawet jeśli drużyna pokona lub uśpi budzącego się Boga, nie ma gwarancji, że on nie powróci — dopóki choć jeden z nich żyje.** Jeśli choć jedna postać opuści Alwarję żywa i wróci w dół Alwy do Stolicy, w ciągu dekad może nieświadomie skazać całe Królestwo na zagładę.
 
 ---
 
 ## 4. Pomost do Kampanii 2: *„Cień w Stolicy”* *(+20 do 40 lat później)*
 
-Decyzje z finału Kampanii 1 bezpośrednio kształtują punkt startowy drugiej kampanii osadzonej w **Stolicy Królestwa**:
-
-*   **Tajemniczy Kult w Stolicy prowadzony przez dawną postać gracza:** Jedna z ocalałych postaci z Kampanii 1, która przez dekady słuchała nieustannego Szeptu (zwłaszcza jeśli wróciła do Stolicy zamiast zostać w izolacji u Severian), **niepostrzeżenie osuwa się w obłęd i staje na czele tajnego kultu** ukrytego wśród arystokracji, robotników lub uczonych w sieci rurociągów Stolicy.
-*   **Status polityczny Królestwa:** Czy w Kampanii 1 Generał Halvorsen pozostał lojalny (wzmacniając absolutyzm), czy ogłosił Republikę na wschodzie (doprowadzając do wojny domowej lub rewolucji w Stolicy po dekadach)?
-*   **Przemysł i Ruda Immaterium:** Jeśli wybrano *Klatkę Technologiczną*, w Kampanii 2 masowe użycie Rudy Immaterium i rurociągów w Stolicy rozszerza się — wraz z epidemią chorób spaczenia w biednych dzielnicach i ryzykiem, że **cała metropolia stanie się nowym źródłem sprzężenia zwrotnego**.
-*   **Rola Severian w Kampanii 2:** Cichy emisariusz lub oddział skrytobójców ze Wspólnoty Severyjskiej przybywa do Stolicy po latach — nie na wojnę, lecz by **zlikwidować ostatnich żyjących świadków Kampanii 1**, zanim Szept rozleje się na całe państwo.
+*   **Tajemniczy Kult w Stolicy prowadzony przez dawną postać gracza:** Jedna z ocalałych postaci z Kampanii 1, która przez dekady słuchała nieustannego Szeptu, **niepostrzeżenie osuwa się w obłęd i staje na czele tajnego kultu** ukrytego wśród arystokracji, robotników lub uczonych w sieci rurociągów Stolicy.
+*   **Status polityczny Królestwa:** Lojalizm Halvorsena (wzmocniony absolutyzm) vs. Republika ogłoszona w Ostrogardzie i Kordynie (zarzewie wojny domowej w Stolicy).
+*   **Przemysł i Ruda Immaterium:** Przy *Klatce Technologicznej* rozbudowa rurociągów w Stolicy rozszerza epidemię chorób spaczenia i grozi zamianą **całej metropolii w nowe źródło sprzężenia zwrotnego**.
+*   **Sewerianie w Stolicy:** Po latach cichy oddział skrytobójców ze Wspólnoty Seweryjskiej (zza gór, znad Sewy) przybywa do Stolicy — **by uciszyć ostatnich żyjących świadków Kampanii 1**, zanim Szept rozleje się na całe państwo.
 
 ---
 > [!note] Nawigacja kampanii *Mroźna Rubież*
-> - Założenia i zasady: [[00 - Zalozenia Swiata i Zasady Magii (1805 AI)]]
-> - Region, miasto i frakcje: [[01 - Region Doliny, Lokacje i Frakcje]]
-> - Przebieg kampanii i zegary: [[02 - Struktura Kampanii i Silnik Eskalacji]]
+> - Założenia, język i zasady: [[00 - Zalozenia Swiata i Zasady Magii (1805 AI)]]
+> - Region, mapa, historia Alwarji i frakcje: [[01 - Region Doliny, Lokacje i Frakcje]]
+> - Plan kampanii (6 etapów), wydarzenia i zegary: [[02 - Struktura Kampanii i Silnik Eskalacji]]
 > - Panel drużyny i zarządzanie regionem (D&D/PF): [[04 - Panel Druzyny i Zarzadzanie Regionem (D&D-PF)]]
