@@ -75,35 +75,40 @@ W kampanii *Mroźna Rubież* odchodzimy od klasycznych podziałów *high fantasy
 
 ## 4. Ruda Immaterium, Praktyczne Zastosowania Magii i Korupcja
 
+> [!note] Spójność z twardymi prawami uniwersum
+> Wszystkie zjawiska w Alwarji podlegają [[Magic System|dualistycznemu modelowi magii]] (fizyczny, mierzalny **Eter Fazowy** + warstwa informacyjna **Immaterium**). Poniżej zestawiono zarówno formalną terminologię Kolegiów i inżynierów, jak i język potoczny używany w kotlinie.
+
 ### Ruda Immaterium (Strategiczny Surowiec Doliny)
-W miejscach o historycznie wysokim natężeniu energii [[The Echo Plane|Płaszczyzny Echa]] powstają **zastygłe węzły Immaterium w formie zasobów mineralnych** — nazywane **Rudą Immaterium**.
-*   **Właściwość:** Działa jak **naturalny akumulator / bateria magiczna**, gromadząc energię z minimalną stratą i oddając ją w kontrolowany sposób.
-*   **Znaczenie strategiczne:** Obok złóż żelaza i węgla to właśnie **Ruda Immaterium** (wydobywana w **Szybie Fosalba**) jest powodem, dla którego Królowa wysyła ekspedycję zamiast po prostu ewakuować Alwarję.
+W miejscach o historycznie wysokim natężeniu energii [[The Echo Plane|Płaszczyzny Echa]] powstają **zastygłe, krystaliczne węzły Eteru Fazowego** — naukowo zwane **Krystalizatem / Rudą Immaterium**, a przez górników i lud *Rudą*, *Żar-kamieniem* lub *Świetlikiem*.
+*   **Właściwość i odnawialność:** Działa jak **naturalny kondensator / bateria magiczna**, gromadząc Eter Fazowy z minimalną stratą i oddając go w kontrolowany sposób. Jest to **zasób odnawialny, lecz skrajnie powolny** (naturalny przyrost żył trwa stulecia), przez co w epoce rosnących manufaktur popyt błyskawicznie wyprzedza regenerację. W okresach desperacji pojawia się zakazana **Kataliza Witalna** (pot. *Krwawa Ruda* / *Czarny Urobek*) — sztuczne przyspieszanie krystalizacji kosztem biomasy lub istot żywych, dające surowiec skrajnie skażony i niestabilny (zob. [[Resources]]).
+*   **Znaczenie strategiczne:** Obok złóż żelaza i węgla to właśnie naturalne złoża **Rudy Immaterium** (wydobywane w **Szybie Fosalba**) są powodem, dla którego Królowa wysyła ekspedycję zamiast po prostu ewakuować Alwarję.
 
 ### Jak Praktycznie Używa Się Magii w 1805 AI?
 
-| Zastosowanie | Opis w świecie | Gdzie występuje |
+Świadome kształtowanie Immaterium bez maszyn jest **umiejętnością wyuczalną** (zależną od edukacji, wyobraźni i dyscypliny — stąd wysoki odsetek prostych praktyków u Sewerian i rosnąca kadra w szkołach Północy). Natomiast **gotowe urządzenia infuzyjne może obsługiwać każdy odpowiednio przeszkolony operator**, pod warunkiem ścisłego przestrzegania procedur BHP:
+
+| Zastosowanie *(nauk. / pot.)* | Opis w świecie | Gdzie występuje |
 | :--- | :--- | :--- |
-| **Runy rzemieślnicze** | Geometryczne wzory wyryte w metalu, kamieniu lub drewnie utrwalające powtarzalne efekty. | Warsztaty, fortyfikacje, bramy miejskie, pancerze oficerskie. |
-| **Klejnoty wzmocnione zaklęciami** | Szlifowane kryształy i fragmenty Rudy Immaterium ładowane konkretnym efektem. | Wyposażenie inżynierów, oficerów, kolegiów i drogich apteczek. |
-| **Rezerwuary mocy** | Zbiorniki i kondensatory (na bazie Rudy Immaterium) magazynujące energię dla maszyn, lamp i ogrzewania. | Pierwsze manufaktury, **prototyp sterowca *„Boreasz I”***, magazyny Kolegium. |
-| **Sieci magiczne (Rurociągi Echa)** | **Eksperymentalna nowość**: system szczelnych rur przesyłających **wolno płynącą magię** niczym gaz lub wodę ze wspólnego rezerwuaru. | **Kolegium Magiczne** w Kordynie oraz najbogatsze kwartały Stolicy Królestwa. |
+| **Matryce runiczne** *(Runy)* | Geometryczne wzory wyryte w metalu, kamieniu lub drewnie utrwalające powtarzalne efekty. **Wrażliwe operacyjnie:** zakłócenie w trakcie pracy lub naruszenie aktywnej runy grozi **Zapaścią Wzorca (*Odrzutem*)** równie katastrofalną jak nieudane zaklęcie. | Warsztaty, fortyfikacje, bramy miejskie, pancerze oficerskie. |
+| **Szlifowane krystalizaty** *(Klejnoty mocy)* | Szlifowane kryształy i fragmenty Rudy Immaterium zaprogramowane na konkretny, wyzwalany efekt. | Wyposażenie inżynierów, oficerów, kolegiów i drogich apteczek. |
+| **Kondensatory fazowe** *(Rezerwuary / Baterie)* | Zbiorniki na bazie Rudy Immaterium magazynujące Eter Fazowy dla maszyn, chłodni, lamp i ogrzewania. | Pierwsze manufaktury, **prototyp sterowca *„Boreasz I”***, magazyny Kolegium. |
+| **Przewody fazowe** *(Rurociągi Echa / Rury)* | **Eksperymentalna nowość**: system szczelnych, ekranowanych rur przesyłających **płynny Eter Fazowy** pod ciśnieniem ze wspólnego kondensatora. | **Kolegium Magiczne** w Kordynie oraz najbogatsze kwartały Stolicy Królestwa. |
 | **Rytuały i inkantacje** | Zbiorowa liturgia [[Church of the Phoenix\|Kościoła Feniksa]], starsze obrzędy Sewerian oraz krwawe praktyki ludowego okultyzmu. | Świątynie, obozowiska Wspólnoty Seweryjskiej, wsie kotliny w kryzysie. |
 
-### Trzy Prawa Magii („Zasada Odroczonego Rachunku”)
-1.  **Prawo Długu i Odrzutu:** Magia nie tworzy z niczego — narzuca rzeczywistości stan podtrzymywany kotwicą (rytuałem, wiarą, rezerwuarami). Gdy kotwica pęknie, rzeczywistość wraca do normy z gwałtownym odrzutem (por. [[Apotheosis and Divinity]]).
-2.  **Ewolucja Wiedzy:** Przed Feniksem magia była abstrakcją na granicy wiary i natury. Kościół zamknął ją w dogmacie. W **1805 AI** Kolegia i tajne Loże badają ją empirycznie (rozumieją też mechanizm wiary), ale **społeczeństwo patrzy na nie z ostrożnością i nieufnością**.
-3.  **Korupcja jako Choroba i Spaczenie Zawodowe:** Robotnicy w pierwszych manufakturach, górnicy wydobywający Rudę Immaterium i technicy przy rurociągach magicznych są wystawieni na realne **choroby spaczenia** (zmiany skórne, krwotoki, zwapnienia płuc, drgawki, zaburzenia czucia, koszmary i paranoję).
+### Zasady Magii w Praktyce („Zasada Odroczonego Rachunku”)
+1.  **Histereza i Odrzut Fazowy (*Prawo Długu i Odrzutu*):** Magia nie tworzy energii z niczego — narzuca rzeczywistości stan podtrzymywany kotwicą (matrycą runiczną, rytuałem, wiarą lub kondensatorem). Gdy kotwica pęknie albo aktywna runa zostanie naruszona podczas pracy, rzeczywistość wraca do normy z gwałtownym **Odrzutem Fazowym** (por. [[Magic System]] i [[Apotheosis and Divinity]]).
+2.  **Ewolucja Wiedzy i Kryzys Elit:** Przed Feniksem magia była domeną kultu i naturalnych rezonatorów. Kościół zamknął ją w dogmacie. W **1805 AI** Kolegia, gildie i tajne Loże badają ją empirycznie jako inżynierię (rosnąca klasa technokratów i kontrelit), ale **społeczeństwo patrzy na nich z nieufnością**, pamiętając cenę dawnych katastrof.
+3.  **Entropia Fazowa i Desynchronizacja Somatyczna (*Spaczenie jako Choroba Zawodowa*):** Sama magia przy zachowaniu norm jest użytecznym narzędziem, lecz każdy proces generuje odpad (**Szum Rezonansowy**). Robotnicy w słabo ekranowanych manufakturach, górnicy wydobywający *Świetlik* i technicy przy przewodach fazowych są wystawieni na realne **choroby spaczenia** (*pylicę świetlną*, zmiany skórne, krwotoki, drętwienie, zaburzenia czucia, *Szepty* i paranoję).
 
 #### Skala Korupcji / Spaczenia Postaci (0–4) — Adaptacja pod D&D 5e i Pathfinder 2e
 
-| Poziom | Objawy fabularne (choroba / spaczenie) | D&D 5e *(sugestia MG)* | Pathfinder 2e *(sugestia MG)* |
+| Poziom | Objawy fabularne (*nauk. Desynchronizacja Somatyczna* / *pot. Spaczenie*) | D&D 5e *(sugestia MG)* | Pathfinder 2e *(sugestia MG)* |
 | :---: | :--- | :--- | :--- |
 | **0** | Zdrowy; brak trwałych objawów. | Brak efektów. | Brak efektów. |
-| **1** | **Pył i drętwienie:** metaliczny posmak, suche oczy, mrowienie w palcach, niespokojne sny. | Utrudnienie przy precyzyjnych testach Zręczności w zimnie; wyczuwanie silnych rezerwuarów. | *Clumsy 1* wyłącznie przy precyzyjnej manipulacji w mrozie; +1 do wykrywania anomalii Echa. |
-| **2** | **Dolegliwości spaczenia:** przewlekły kaszel, bladość, spowolnione gojenie, osłabiona empatia i drażliwość. | **1 poziom Wyczerpania** (usuwany tylko w Lazarecie!) oraz utrudnienie w testach *Insight / Persuasion* opartych na współczuciu. | *Drained 1* lub *Sickened 1* (trwałe do leczenia w Lazarecie) i -1 do *Diplomacy*. |
-| **3** | **Rozchwianie zmysłów:** migreny, drżenie rąk, szepty na granicy słyszalności, zatrzymywanie się zegarków, obsesyjna myśl. | Utrudnienie w testach *Concentration* i rzutach obronnych przeciwko strachowi/urokom; raz dziennie ryzyko krótkiej zawiechy przy stresie. | *Stupefied 1* oraz -2 przeciw efektom *Mental / Fear*. |
-| **4** | **Głębokie spaczenie:** ciało kruche lub zdeformowane chorobą; kontakt z rzeczywistością zanika. | Wymaga pilnej kwarantanny i leczenia w Lazarecie; dalszy wzrost oznacza wycofanie postaci (obłęd lub śmierć). | *Doomed 2* + *Drained 2*; bez izolacji i długiej kuracji postać wypada z gry. |
+| **1** | **Pył i drętwota:** metaliczny posmak, suche oczy, mrowienie w palcach, niespokojne sny. | Utrudnienie przy precyzyjnych testach Zręczności w zimnie; wyczuwanie silnych kondensatorów i żył Rudy. | *Clumsy 1* wyłącznie przy precyzyjnej manipulacji w mrozie; +1 do wykrywania anomalii Echa. |
+| **2** | **Wiąd zawodowy:** przewlekły kaszel (*pylica świetlna*), bladość, spowolnione gojenie, osłabiona empatia i drażliwość. | **1 poziom Wyczerpania** (usuwany tylko w Lazarecie!) oraz utrudnienie w testach *Insight / Persuasion* opartych na współczuciu. | *Drained 1* lub *Sickened 1* (trwałe do leczenia w Lazarecie) i -1 do *Diplomacy*. |
+| **3** | **Rozchwianie fazowe:** migreny, drżenie rąk, *Szepty* na granicy słyszalności, zatrzymywanie się zegarków, obsesyjna myśl. | Utrudnienie w testach *Concentration* i rzutach obronnych przeciwko strachowi/urokom; raz dziennie ryzyko krótkiej zawiechy przy stresie. | *Stupefied 1* oraz -2 przeciw efektom *Mental / Fear*. |
+| **4** | **Głęboka desynchronizacja:** ciało kruche, skrystalizowane lub zdeformowane chorobą; kontakt z rzeczywistością zanika. | Wymaga pilnej kwarantanny i leczenia w Lazarecie; dalszy wzrost oznacza wycofanie postaci (obłęd lub śmierć). | *Doomed 2* + *Drained 2*; bez izolacji i długiej kuracji postać wypada z gry. |
 
 ---
 
